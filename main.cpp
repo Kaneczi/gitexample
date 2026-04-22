@@ -8,6 +8,7 @@ void usage(char *programName) {
     printf("\tadd\n");
     printf("\tsubt\n");
     printf("\tmult\n");
+    printf("\tdiv\n");
 }
     int main(int argc, char* argv[]) {
 
@@ -32,6 +33,17 @@ void usage(char *programName) {
             if (!strcmp("mult", argv[2])) {
                 result = number1 * number2;
                 printf("%d * %d = %d\n", number1, number2, result);
+                return 0;
+            }
+            if (!strcmp("div", argv[2])) {
+                if(number2==0){
+                    printf("cannot divide by 0.");
+                    return 0;
+                }
+
+
+                result = number1 / number2;
+                printf("%d / %d = %d\n", number1, number2, result);
                 return 0;
             }
         }
