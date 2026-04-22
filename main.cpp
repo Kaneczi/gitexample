@@ -9,6 +9,8 @@ void usage(char *programName) {
     printf("\tsubt\n");
     printf("\tmult\n");
     printf("\tdiv\n");
+    printf("\tpowerof\n");
+    printf("\n");
 }
     int main(int argc, char* argv[]) {
 
@@ -44,6 +46,11 @@ void usage(char *programName) {
 
                 result = number1 / number2;
                 printf("%d / %d = %d\n", number1, number2, result);
+                return 0;
+            }
+            if (!strcmp("powerof", argv[2])) {
+                result = pow(number1, number2);
+                printf("%d ^ %d = %d\n", number1, number2, result);
                 return 0;
             }
         }
